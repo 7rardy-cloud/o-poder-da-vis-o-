@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>O Poder da Visão - Inovação e Inteligência Artificial em Óptica</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: linear-gradient(180deg, #0a0f1f, #1b2340);
+      color: #fff;
+      line-height: 1.6;
+    }
+
+    header {
+      text-align: center;
+      padding: 80px 20px 40px;
+      background: rgba(0, 0, 0, 0.4);
+    }
+
+    header h1 {
+      font-size: 3rem;
+      color: #00d4ff;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+    }
+
+    header p {
+      margin-top: 10px;
+      font-size: 1.2rem;
+      color: #ddd;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: #00d4ff;
+      text-align: center;
+    }
+
+    .palestrante {
+      display: flex;
+      align-items: center;
+      flex-direction: column;
+      gap: 15px;
+      text-align: center;
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: 15px;
+      padding: 25px;
+      margin: 30px 0;
+      box-shadow: 0 0 15px rgba(0, 212, 255, 0.2);
+    }
+
+    .palestrante img {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      border: 3px solid #00d4ff;
+      object-fit: cover;
+    }
+
+    .palestrante h3 {
+      color: #fff;
+      font-size: 1.3rem;
+    }
+
+    .palestrante p {
+      font-size: 1rem;
+      color: #ccc;
+    }
+
+    .detalhes-evento {
+      background: rgba(0, 0, 0, 0.3);
+      border: 1px solid #00d4ff;
+      border-radius: 12px;
+      padding: 30px;
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    .detalhes-evento h3 {
+      color: #00d4ff;
+      font-size: 1.5rem;
+      margin-bottom: 15px;
+    }
+
+    .detalhes-evento p {
+      font-size: 1rem;
+      color: #ccc;
+      margin-bottom: 10px;
+    }
+
+    footer {
+      background: #050814;
+      color: #aaa;
+      text-align: center;
+      padding: 30px;
+      margin-top: 50px;
+      border-top: 1px solid #00d4ff;
+    }
+
+    .botao-inscricao {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 30px;
+      background: #00d4ff;
+      color: #000;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: all 0.3s;
+    }
+
+    .botao-inscricao:hover {
+      background: #00a0c3;
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2.3rem;
+      }
+
+      .palestrante img {
+        width: 130px;
+        height: 130px;
+      }
+
+      .detalhes-evento {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>O Poder da Visão</h1>
+    <p>Inovação e Inteligência Artificial para o Futuro da Óptica</p>
+  </header>
+
+  <section>
+    <h2>Um evento que une tecnologia, visão e propósito</h2>
+    <p style="text-align: center; color: #bbb; margin-top: 15px;">
+      Pela primeira vez no Brasil, uma palestra que conecta o poder da visão humana com o poder da inteligência artificial.
+      Um evento criado para ópticos, empreendedores e profissionais que acreditam em um futuro tecnológico e humano.
+    </p>
+
+    <div class="palestrante">
+      <img src="https://via.placeholder.com/160" alt="Rafael Batista" />
+      <h3>Rafael Batista</h3>
+      <p>Especialista em comunicação óptica, fundador da Conexão Óptica e criador do método Multifocal Revelado. Conhecido por transformar conhecimento técnico em linguagem acessível e inspiradora.</p>
+    </div>
+
+    <div class="palestrante">
+      <img src="https://via.placeholder.com/160" alt="Robson" />
+      <h3>Robson</h3>
+      <p>Contador e estrategista de negócios, com foco em inovação, gestão inteligente e inteligência de dados aplicada ao setor óptico.</p>
+    </div>
+
+    <div class="detalhes-evento">
+      <h3>📅 Data e Local</h3>
+      <p><strong>25 de novembro de 2025</strong></p>
+      <p>Centro Empresarial Dácia Select</p>
+      <p>Próximo ao Rio Preto Shopping<br>Av. Anísio Haddad, 6900 - Jardim Aclimação, São José do Rio Preto - SP</p>
+
+      <a href="#" class="botao-inscricao">Garanta sua vaga</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 O Poder da Visão | Desenvolvido por 7 Rardy</p>
+  </footer>
+
+</body>
+</html>
